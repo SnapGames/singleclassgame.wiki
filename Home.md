@@ -34,7 +34,7 @@ You can choose between 2 ways :
 On the windows platform, you will be able to run a specific executable:
 
 ```dos
-c:\> target\sigleclassgame.exe
+c:\> target\singleclassgame.exe
 ```
 
 ### Develop
